@@ -1,0 +1,14 @@
+/Users/isaiahglass/dotnet-tutorial/bin/Debug/net10.0/dotnet-tutorial
+/Users/isaiahglass/dotnet-tutorial/bin/Debug/net10.0/dotnet-tutorial.deps.json
+/Users/isaiahglass/dotnet-tutorial/bin/Debug/net10.0/dotnet-tutorial.runtimeconfig.json
+/Users/isaiahglass/dotnet-tutorial/bin/Debug/net10.0/dotnet-tutorial.dll
+/Users/isaiahglass/dotnet-tutorial/bin/Debug/net10.0/dotnet-tutorial.pdb
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.GeneratedMSBuildEditorConfig.editorconfig
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.AssemblyInfoInputs.cache
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.AssemblyInfo.cs
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.csproj.CoreCompileInputs.cache
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.dll
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/refint/dotnet-tutorial.dll
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.pdb
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/dotnet-tutorial.genruntimeconfig.cache
+/Users/isaiahglass/dotnet-tutorial/obj/Debug/net10.0/ref/dotnet-tutorial.dll
